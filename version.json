@@ -1,5 +1,5 @@
 {
-    "version": "4.0.2",
-    "url_win_zip": "https://github.com/rraaiss/botoyu-releases/releases/download/v4.0.1/Bflow_Windows.zip",
-    "url_mac_zip": "https://github.com/rraaiss/botoyu-releases/releases/download/v4.0.1/Bflow_Mac.zip"
+    "version": "4.0.3",
+    "url_win_zip": "https://github.com/rraaiss/botoyu-releases/releases/download/v4.0.1/BflowBot_WinX64.zip",
+    "url_mac_zip": "https://github.com/rraaiss/botoyu-releases/releases/download/v4.0.1/BflowBot_macARM.zip"
 }
